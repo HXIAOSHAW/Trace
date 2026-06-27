@@ -1,0 +1,8 @@
+PLACEHOLDER: Replace this file with an actual screenshot of the Aikido Security scan report from the hackathon demo.
+
+To generate a real report:
+1. Run your agent pipeline with Aikido scanning enabled
+2. Export the scan results from the Aikido dashboard
+3. Take a screenshot and save it here as aikido-security-report.png
+
+This placeholder file will be ignored by image renderers.
